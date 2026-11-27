@@ -20,6 +20,8 @@ jobs:
       - run: curl -fL -o site.zip https://github.com/maktabty-app/maktabty-web/releases/download/v1.0/3-site.zip
       - run: mkdir _site && unzip -q site.zip -d _site && touch _site/.nojekyll
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
