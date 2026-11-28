@@ -9,7 +9,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - run: curl -fL -o site.zip https://github.com/maktabty-app/maktabty-web/releases/download/v13/1-site13.zip
+      - run: curl -fL -o site.zip https://github.com/maktabty-app/maktabty-web/releases/download/v14/1-site14.zip
       - run: mkdir _site && unzip -q site.zip -d _site && touch _site/.nojekyll
       - run: |
           cd _site
